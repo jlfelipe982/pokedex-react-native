@@ -5,9 +5,9 @@ Aplicativo desenvolvido em React Native com Expo que consome a API pública Pok�
 ## Tecnologias Utilizadas
 * React Native
 * Expo
-* React Native Paper (react-native-paper)
-* React Navigation (@react-navigation/native-stack)
-* AsyncStorage (@react-native-async-storage/async-storage)
+* React Native Paper 
+* React Navigation 
+* AsyncStorage 
 * PokéAPI (https://pokeapi.co/api/v2/pokemon)
 
 ## Como Executar o Projeto
